@@ -39,6 +39,8 @@ The follow-up in [DECIDE.md](DECIDE.md) is the decision. On Kop van Zuid the pix
 
 [MAGNITUDE.md](MAGNITUDE.md) is the per-pixel layover magnitude, in metres: how far the farthest echo in a layover pixel came from. A v2 tile cannot supply it. [REPORT_v5.md](sar/output/v5/REPORT_v5.md) is the rebuild from the PDOK AHN4 WCS and 3DBAG v20250903, on the same 15 strips as v4. 3503 tiles, `label_version` `v5-agreed-mag`. The mask pack is the GitHub release `v5`. v2 was not modified.
 
+The 8 March 2023 open SICD does not make a paired set with the MAG-POL. Valid overlap is 160,175 m², and no 3DBAG footprint sits 40 m inside it ([PAIRS.md](PAIRS.md)). Nothing was packed.
+
 **SNAP was not an independent check.** ESA SNAP 14.0.0 is installed and can open the 22 Aug SLC (`20190822074237_20190822074521`). The product is not a radar-geometry SLC:
 
 - `image_geometry.type` is `surface` (`surface_type` `affine`). The pixels already sit on an EPSG:32631 grid at 0.25 m. Columns are not slant-range samples.
@@ -97,6 +99,7 @@ v1 (409 tiles, `sar/output/dataset`) is a different release and a different labe
 | [V4.md](V4.md) | The same labels with clutter marked ignore. The port strip clears +1.5 dB. Fifteen strips tiled. |
 | [REPORT_v4.md](REPORT_v4.md) | Per-strip gate, ignored fraction, class shares, coverage. |
 | [MAGNITUDE.md](MAGNITUDE.md) | Layover magnitude in metres, the v5 tiles, and why a v2 tile cannot supply it. |
+| [PAIRS.md](PAIRS.md) | Overlap of the 8 March 2023 open SICD with valid SpaceNet 6 MAG-POL. 160,175 m². No building has 40 m to spare. |
 | [sar/output/v5/REPORT_v5.md](sar/output/v5/REPORT_v5.md) | v5 rebuilt from AHN and 3DBAG. Magnitude, the footprint ignore, the comparison with v4. |
 | [TRAIN.md](TRAIN.md) | U-Net recipe: 4-channel dB, train-only norm, no vertical flip, stop on mean IoU of the rare classes. |
 

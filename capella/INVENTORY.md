@@ -24,6 +24,8 @@ Platforms are capella-6, capella-8, capella-6, capella-15, capella-15, in that o
 
 There is no Rotterdam spotlight over the tall buildings. The 8 March spotlight's footprint is 4.237–4.320°E, 51.863–51.915°N. De Rotterdam and the Maastoren are near 4.49°E and are outside it.
 
+The overlap of that spotlight with valid SpaceNet 6 MAG-POL is 160,175 m². Six footprints sit fully inside it. None has 40 m to spare. The measurement is [PAIRS.md](../PAIRS.md). No paired release was made.
+
 ## US cities
 
 Fewer than 10 Dutch SICDs, so the same 1,510 items were counted over the United States. A footprint counts for a city when its centroid is inside longitude −125 to −66 and latitude 24 to 50, and the city is the most populous GeoNames place (cities with population at least 15,000, feature class P, country US) within 30 km of that centroid. 460 centroids are in that box. 353 fall within 30 km of such a place. 107 do not and are not in the table.
